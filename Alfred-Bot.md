@@ -1,0 +1,1 @@
+Alfred Bot é um bot para utilização em grupos do Telegram.
