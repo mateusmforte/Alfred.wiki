@@ -13,4 +13,4 @@
 
 **6 - Notícias**
 
-**7 - Envia lembretes adicionados pelo usuários.
+**7 - Envia lembretes adicionados pelo usuários.**
